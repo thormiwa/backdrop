@@ -4,7 +4,7 @@
   "description": "backdrop engineering challenge",
   "main": "index.js",
   "scripts": {
-    "dev": "nodemon --delay 2.5 server.js",
+    "dev": "node init && nodemon --delay 2.5 server.js",
     "test:unit": "jest",
     "test:watch": "jest --watch"
   },
